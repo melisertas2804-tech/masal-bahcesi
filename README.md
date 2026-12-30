@@ -7,6 +7,8 @@ Masal Bahçesi, sekiz Anadolu halk masalını günümüz Türkçesinde bir araya
 
 [![Notebook'u Colab'de aç](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/melisertas2804-tech/masal-bahcesi/blob/main/masal_analizi_final.ipynb)
 
+[Final sunum videosu](https://www.youtube.com/watch?v=-Y_uIElvWYA)
+
 ## Çalıştırma
 
 - index.html dosyasını bir tarayıcıda açın. Sunucu veya API anahtarı gerekmez.
@@ -42,7 +44,7 @@ Bu oranlar koleksiyonun sözcük dağılımını ölçer; tüm Türk masalların
 ## Google Colab'de yeniden üretim
 
 1. Yukarıdaki “Colab'de aç” düğmesine tıklayın.
-2. Çalışma zamanı → Tümünü çalıştır. 20 kod hücresi veriyi, tabloları, yedi statik grafiği, Plotly grafiğini, karakter ağını ve JSON bloklarını üretir.
+2. Çalışma zamanı → Tümünü çalıştır. 21 kod hücresi veriyi, tabloları, yedi statik grafiği, Plotly grafiğini, karakter ağını ve JSON bloklarını üretir.
 3. Siteyi güncellemek için son hücredeki # html_guncelle() satırının başından # işaretini kaldırın ve yalnızca o hücreyi tekrar çalıştırın.
 4. Dosya yükleme kutusunda güncel index.html dosyasını seçin. Kod bütün yeni grafik, açıklama ve JSON bloklarını yeniden gömerek index.html dosyasını indirir.
 
